@@ -11,7 +11,7 @@ https://www.drupal.org/project/geofield
 GeoPHP
 
 OpenLayers
-Displays contetn with geo data as layers on top of base maps
+Displays content with geo data as layers on top of base maps
 https://www.drupal.org/node/1481374
 
 Address field
@@ -19,10 +19,10 @@ Address field
 Povnet Content Types
 Povnet Views
 
-* Addressfield to store location information for advocates,
+* [Addressfield](https://www.drupal.org/project/addressfield) to store location information for advocates,
 * Geocoder to convert that to latitude & longitude, 
 * Geofield to store the latitude & longitude, 
-* Openlayers to display this information on a map using Google Maps, Open street map, or another supported mapping
+* [OpenLayers](https://www.drupal.org/project/openlayers) to display this information on a map using Google Maps, Open street map, or another supported mapping
 provider as a backend.
 
 Koumbit
